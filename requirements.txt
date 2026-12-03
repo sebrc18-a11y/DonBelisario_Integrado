@@ -1,0 +1,7 @@
+# Lo único que necesita la aplicación para ejecutarse
+openpyxl>=3.1
+
+# Solo para desarrollo / pruebas / empaquetado (opcional)
+# pyinstaller      -> generar el .exe (build.ps1 lo instala solo)
+# lxml             -> regenerar el workflow de OpenRPA (openrpa\construir_integrada.py)
+# aiosmtpd, cryptography -> pruebas de envío de correo (tests\test_correo.py)

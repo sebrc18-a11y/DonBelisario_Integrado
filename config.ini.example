@@ -1,0 +1,20 @@
+# Copia este archivo como  config.ini  dentro de la carpeta de datos de la tienda
+# (por ejemplo D:\Don Belisario\config.ini) y completa el correo.
+# Lo leen la aplicación de escritorio y el workflow de OpenRPA. NO lo compartas ni lo subas a un repositorio.
+
+# --- Correo de envío (Gmail con "clave de aplicación"; NO uses la contraseña normal) ---
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=tu_correo_de_envio@gmail.com
+SMTP_APP_PASSWORD=xxxx xxxx xxxx xxxx
+MAIL_TO=gerente@ejemplo.com
+
+# --- Reglas (solo las usa la aplicación de escritorio) ---
+# Colchón de seguridad del Bot 4 (1.15 = 15 %)
+MARGEN_SEGURIDAD=1.15
+# columna = original: usa la columna ConsumoRequerido de stock.xlsx
+# bot1    = integrado: usa el consumo teórico que calcula el Bot 1
+FUENTE_CONSUMO=columna
+# separado = original: un correo por bot
+# unico    = integrado: un solo correo consolidado con los 3 reportes
+MODO_CORREO=separado
